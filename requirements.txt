@@ -1,0 +1,43 @@
+# Core Dependencies
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.5.3
+python-multipart>=0.0.6
+
+# AI/ML
+huggingface_hub>=0.18.0
+torch>=2.9.0
+transformers>=4.37.2
+peft>=0.7.1
+bitsandbytes>=0.41.3
+accelerate>=0.26.1
+sentence-transformers>=2.3.1
+
+# RAG
+langchain>=0.1.0
+langchain-community>=0.0.10
+faiss-cpu>=1.12.0
+pypdf>=3.17.4
+python-docx>=1.1.0
+chromadb>=0.4.22
+
+# OCR for image-based PDFs
+pytesseract>=0.3.10
+Pillow>=10.0.0
+pymupdf>=1.23.0
+pdf2image>=1.16.0
+
+# Utilities
+numpy>=1.26.3
+pandas>=2.2.0
+scikit-learn>=1.4.0
+tqdm>=4.66.1
+python-dotenv>=1.0.0
+
+# GPU Monitoring
+datasets>=2.14.0
+pynvml>=11.5.0
+
+# API
+httpx>=0.26.0
+aiofiles>=23.2.1
